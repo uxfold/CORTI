@@ -9,7 +9,7 @@ export function ContactForm() {
   const [name, setName] = useState("");
   const [sent, setSent] = useState(false);
 
-  function onSubmit(e: FormEvent) {
+  function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const form = e.currentTarget;
     const data = new FormData(form);
